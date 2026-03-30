@@ -44,109 +44,63 @@ border-radius:50%;
 .hero h1{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;margin-bottom:8px;letter-spacing:-0.02em}
 .hero p{font-size:1rem;opacity:0.85;max-width:520px}
 
-.lang-bar{
-display:flex;gap:6px;margin-top:20px;
-}
+.lang-bar{display:flex;gap:6px;margin-top:20px}
 .lang-btn{
 background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.2);
 color:#fff;padding:6px 16px;border-radius:20px;cursor:pointer;
-font-family:'DM Sans',sans-serif;font-size:0.85rem;font-weight:600;
-transition:all 0.2s;
+font-family:'DM Sans',sans-serif;font-size:0.85rem;font-weight:600;transition:all 0.2s;
 }
 .lang-btn:hover{background:rgba(255,255,255,0.2)}
 .lang-btn.active{background:#fff;color:var(--brand);border-color:#fff}
 
-.progress-wrap{
-max-width:720px;margin:-28px auto 0;padding:0 24px;position:relative;z-index:2;
-}
-.progress-card{
-background:var(--card);border-radius:var(--radius);padding:20px 24px;
-box-shadow:var(--shadow);display:flex;align-items:center;gap:16px;
-}
+.progress-wrap{max-width:720px;margin:-28px auto 0;padding:0 24px;position:relative;z-index:2}
+.progress-card{background:var(--card);border-radius:var(--radius);padding:20px 24px;box-shadow:var(--shadow);display:flex;align-items:center;gap:16px}
 .progress-ring{position:relative;width:56px;height:56px;flex-shrink:0}
 .progress-ring svg{transform:rotate(-90deg)}
 .progress-ring circle{fill:none;stroke-width:5}
 .progress-ring .bg{stroke:var(--border)}
 .progress-ring .fg{stroke:var(--check-border);stroke-linecap:round;transition:stroke-dashoffset 0.5s ease}
-.progress-pct{
-position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
-font-size:0.85rem;font-weight:700;color:var(--text);
-}
+.progress-pct{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:0.85rem;font-weight:700;color:var(--text)}
 .progress-text{font-size:0.9rem;color:var(--text-muted)}
 .progress-text strong{color:var(--text);font-weight:600}
 
 .content{max-width:720px;margin:32px auto;padding:0 24px 80px}
 .section{margin-bottom:32px}
-.section-header{
-display:flex;align-items:center;gap:12px;margin-bottom:16px;
-cursor:pointer;user-select:none;
-}
-.section-icon{
-width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;
-font-size:1.2rem;flex-shrink:0;
-}
+.section-header{display:flex;align-items:center;gap:12px;margin-bottom:16px;cursor:pointer;user-select:none}
+.section-icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
 .section-icon.red{background:rgba(171,12,47,0.08);color:var(--brand)}
 .section-icon.gold{background:rgba(212,168,83,0.12);color:#B8922E}
 .section-icon.green{background:rgba(34,197,94,0.08);color:#16A34A}
 .section-icon.blue{background:rgba(59,130,246,0.08);color:#2563EB}
 .section-icon.purple{background:rgba(139,92,246,0.08);color:#7C3AED}
 .section-title{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:600;flex:1}
-.section-count{
-font-size:0.75rem;font-weight:600;color:var(--text-muted);
-background:var(--bg);padding:3px 10px;border-radius:12px;
-}
-.section-toggle{
-width:28px;height:28px;border-radius:50%;background:var(--bg);
-display:flex;align-items:center;justify-content:center;transition:transform 0.3s;
-font-size:0.7rem;color:var(--text-muted);
-}
+.section-count{font-size:0.75rem;font-weight:600;color:var(--text-muted);background:var(--bg);padding:3px 10px;border-radius:12px}
+.section-toggle{width:28px;height:28px;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center;transition:transform 0.3s;font-size:0.7rem;color:var(--text-muted)}
 .section.collapsed .section-toggle{transform:rotate(-90deg)}
 .section.collapsed .check-list{display:none}
 
 .check-list{display:flex;flex-direction:column;gap:8px}
-.check-item{
-background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
-padding:14px 16px;display:flex;align-items:flex-start;gap:12px;
-cursor:pointer;transition:all 0.25s;position:relative;overflow:hidden;
-}
+.check-item{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px;display:flex;align-items:flex-start;gap:12px;cursor:pointer;transition:all 0.25s;position:relative;overflow:hidden}
 .check-item:hover{box-shadow:var(--shadow-hover);border-color:#D4D0C8}
 .check-item.done{background:var(--check-bg);border-color:var(--check-border)}
 .check-item.done .check-box{background:var(--check-border);border-color:var(--check-border)}
 .check-item.done .check-box::after{opacity:1;transform:scale(1)}
 .check-item.done .check-label{text-decoration:line-through;color:var(--text-muted)}
-
-.check-box{
-width:22px;height:22px;border-radius:6px;border:2px solid #C8C4BC;
-flex-shrink:0;margin-top:1px;position:relative;transition:all 0.2s;
-}
-.check-box::after{
-content:'\2713';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
-color:#fff;font-size:0.75rem;font-weight:700;opacity:0;transform:scale(0.5);transition:all 0.2s;
-}
+.check-box{width:22px;height:22px;border-radius:6px;border:2px solid #C8C4BC;flex-shrink:0;margin-top:1px;position:relative;transition:all 0.2s}
+.check-box::after{content:'\2713';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:0.75rem;font-weight:700;opacity:0;transform:scale(0.5);transition:all 0.2s}
 .check-info{flex:1;min-width:0}
 .check-label{font-size:0.95rem;font-weight:500;transition:all 0.3s}
 .check-desc{font-size:0.82rem;color:var(--text-muted);margin-top:3px;line-height:1.5}
-.check-tag{
-display:inline-block;font-size:0.7rem;font-weight:600;padding:2px 8px;
-border-radius:6px;margin-top:6px;text-transform:uppercase;letter-spacing:0.03em;
-}
+.check-tag{display:inline-block;font-size:0.7rem;font-weight:600;padding:2px 8px;border-radius:6px;margin-top:6px;text-transform:uppercase;letter-spacing:0.03em}
 .tag-required{background:rgba(171,12,47,0.08);color:var(--brand)}
 .tag-recommended{background:rgba(212,168,83,0.1);color:#9A7B2A}
 .tag-optional{background:rgba(107,107,107,0.08);color:var(--text-muted)}
 
-.cta-box{
-background:linear-gradient(135deg,var(--brand),var(--brand-dark));
-border-radius:var(--radius);padding:28px 24px;color:#fff;text-align:center;margin-top:40px;
-}
+.cta-box{background:linear-gradient(135deg,var(--brand),var(--brand-dark));border-radius:var(--radius);padding:28px 24px;color:#fff;text-align:center;margin-top:40px}
 .cta-box h3{font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:8px}
 .cta-box p{font-size:0.9rem;opacity:0.85;margin-bottom:16px}
-.cta-btn{
-display:inline-block;background:#fff;color:var(--brand);padding:10px 28px;
-border-radius:8px;font-weight:700;font-size:0.9rem;text-decoration:none;
-transition:transform 0.2s,box-shadow 0.2s;
-}
+.cta-btn{display:inline-block;background:#fff;color:var(--brand);padding:10px 28px;border-radius:8px;font-weight:700;font-size:0.9rem;text-decoration:none;transition:transform 0.2s,box-shadow 0.2s}
 .cta-btn:hover{transform:translateY(-1px);box-shadow:0 4px 16px rgba(0,0,0,0.2)}
-
 .phone-link{color:#fff;text-decoration:none;font-weight:600;opacity:0.9}
 .phone-link:hover{opacity:1;text-decoration:underline}
 
@@ -197,243 +151,27 @@ transition:transform 0.2s,box-shadow 0.2s;
 <div class="content" id="checklistContent"></div>
 
 <script>
-var T = {
-de:{
-hero_title:"Pre-Arrival Checkliste",
-hero_sub:"Alles, was du vor deiner Ankunft in Deutschland erledigen musst \u2013 Schritt f\u00fcr Schritt.",
-progress_label:"Aufgaben erledigt",
-cta_title:"Brauchst du Unterst\u00fctzung?",
-cta_text:"StudiStep begleitet dich durch jeden Schritt \u2013 von der Bewerbung bis zur Ankunft.",
-cta_btn:"Kostenlos beraten lassen",
-s1_title:"Studienwahl \u0026 Bewerbung",
-s2_title:"Zulassung \u0026 Dokumente",
-s3_title:"Visum \u0026 Finanzen",
-s4_title:"Versicherung \u0026 Unterkunft",
-s5_title:"Reise \u0026 Vorbereitung",
-required:"Pflicht",recommended:"Empfohlen",optional:"Optional",
-items:[
-{s:0,l:"Studiengang recherchieren \u0026 ausw\u00e4hlen",d:"Vergleiche Programme, St\u00e4dte und Universit\u00e4ten. Achte auf Sprache, NC und Semesterzeiten.",t:"required"},
-{s:0,l:"Sprachnachweis ablegen (DSH / TestDaF / IELTS)",d:"Je nach Studiengang brauchst du einen Deutsch- oder Englischnachweis.",t:"required"},
-{s:0,l:"uni-assist oder Direktbewerbung einreichen",d:"Pr\u00fcfe, ob deine Uni \u00fcber uni-assist oder direkt bewirbt. Fristen beachten!",t:"required"},
-{s:0,l:"APS-Zertifikat beantragen (falls erforderlich)",d:"F\u00fcr Bewerber aus bestimmten L\u00e4ndern (z.B. China, Vietnam) ist das APS-Zertifikat Pflicht.",t:"required"},
-{s:0,l:"Vorbereitungskurs / Studienkolleg pr\u00fcfen",d:"Falls dein Abschluss nicht direkt anerkannt wird, brauchst du ggf. ein Studienkolleg.",t:"recommended"},
-{s:1,l:"Zulassungsbescheid erhalten \u0026 pr\u00fcfen",d:"Lies den Bescheid genau \u2013 achte auf Bedingungen, Fristen und n\u00e4chste Schritte.",t:"required"},
-{s:1,l:"Dokumente beglaubigen \u0026 \u00fcbersetzen lassen",d:"Abschl\u00fcsse, Geburtsurkunde etc. \u2013 vereidigte \u00dcbersetzung ins Deutsche.",t:"required"},
-{s:1,l:"Semesterbeitrag \u00fcberweisen",d:"\u00dcberweise den Semesterbeitrag fristgerecht an die Uni.",t:"required"},
-{s:1,l:"Immatrikulationsunterlagen vorbereiten",d:"Passfoto, ausgef\u00fcllte Formulare, Krankenversicherungsnachweis etc.",t:"required"},
-{s:2,l:"Sperrkonto er\u00f6ffnen (ca. 11.904 \u20ac/Jahr)",d:"Pflicht f\u00fcr das Visum. Anbieter: Expatrio, Fintiba, Deutsche Bank.",t:"required"},
-{s:2,l:"Visum beantragen (Studienvisum \u00a7 16b)",d:"Termin bei der deutschen Botschaft. Unterlagen: Zulassung, Sperrkonto, Versicherung, Pass.",t:"required"},
-{s:2,l:"Finanzierungsnachweis zusammenstellen",d:"Sperrkonto, Stipendium oder Verpflichtungserkl\u00e4rung.",t:"required"},
-{s:2,l:"Stipendienm\u00f6glichkeiten pr\u00fcfen (DAAD etc.)",d:"DAAD, Erasmus+, Stiftungen \u2013 Bewerbungsfristen beachten.",t:"recommended"},
-{s:3,l:"Krankenversicherung abschlie\u00dfen",d:"Gesetzliche (TK, AOK, Barmer) oder private KV \u2013 Pflicht f\u00fcr Einschreibung \u0026 Visum.",t:"required"},
-{s:3,l:"Reisekrankenversicherung f\u00fcr die ersten Wochen",d:"Deckt den Zeitraum ab, bis die deutsche KV greift.",t:"recommended"},
-{s:3,l:"Unterkunft suchen (Wohnheim / WG / Wohnung)",d:"Studentenwerk-Wohnheim, WG-Gesucht.de oder private Angebote. Fr\u00fchzeitig bewerben!",t:"required"},
-{s:3,l:"Haftpflichtversicherung abschlie\u00dfen",d:"Sch\u00fctzt vor Schadensersatzforderungen \u2013 in Deutschland sehr empfehlenswert.",t:"recommended"},
-{s:4,l:"Flug buchen",d:"Buche rechtzeitig und plane Gep\u00e4ck f\u00fcr den Umzug ein.",t:"required"},
-{s:4,l:"Wichtige Dokumente kopieren \u0026 digital sichern",d:"Pass, Zulassung, Versicherung, Mietvertrag \u2013 alles als Kopie und in der Cloud.",t:"required"},
-{s:4,l:"Grundlegendes Deutsch lernen (A1\u2013A2)",d:"Auch f\u00fcr englischsprachige Programme: Alltagsdeutsch hilft enorm.",t:"recommended"},
-{s:4,l:"SIM-Karte / Internet f\u00fcr Deutschland organisieren",d:"Prepaid-SIM vorab bestellen oder am Flughafen kaufen.",t:"optional"},
-{s:4,l:"Packliste erstellen \u0026 packen",d:"Wichtige Medikamente, Adapter (Typ C/F), warme Kleidung, Unterlagen-Mappe.",t:"recommended"}
-]
-},
-tr:{
-hero_title:"Var\u0131\u015f \u00d6ncesi Kontrol Listesi",
-hero_sub:"Almanya\u2019ya gelmeden \u00f6nce tamamlaman gereken her \u015fey \u2013 ad\u0131m ad\u0131m.",
-progress_label:"g\u00f6rev tamamland\u0131",
-cta_title:"Deste\u011fe ihtiyac\u0131n var m\u0131?",
-cta_text:"StudiStep, ba\u015fvurudan var\u0131\u015fa kadar her ad\u0131mda sana e\u015flik eder.",
-cta_btn:"\u00dccretsiz dan\u0131\u015fmanl\u0131k al",
-s1_title:"B\u00f6l\u00fcm Se\u00e7imi \u0026 Ba\u015fvuru",
-s2_title:"Kabul \u0026 Belgeler",
-s3_title:"Vize \u0026 Finans",
-s4_title:"Sigorta \u0026 Konaklama",
-s5_title:"Seyahat \u0026 Haz\u0131rl\u0131k",
-required:"Zorunlu",recommended:"Tavsiye",optional:"Opsiyonel",
-items:[
-{s:0,l:"B\u00f6l\u00fcm ara\u015ft\u0131r ve se\u00e7",d:"Programlar\u0131, \u015fehirleri ve \u00fcniversiteleri kar\u015f\u0131la\u015ft\u0131r. Dil, kontenjan ve d\u00f6nem tarihlerine dikkat et.",t:"required"},
-{s:0,l:"Dil s\u0131nav\u0131n\u0131 ge\u00e7 (DSH / TestDaF / IELTS)",d:"B\u00f6l\u00fcme g\u00f6re Almanca veya \u0130ngilizce dil belgesi gerekli.",t:"required"},
-{s:0,l:"uni-assist veya do\u011frudan ba\u015fvuru yap",d:"\u00dcniversitenin uni-assist m\u0131 yoksa do\u011frudan m\u0131 ba\u015fvuru kabul etti\u011fini kontrol et.",t:"required"},
-{s:0,l:"APS sertifikas\u0131 ba\u015fvurusu (gerekiyorsa)",d:"Baz\u0131 \u00fclkelerden ba\u015fvuranlar i\u00e7in APS sertifikas\u0131 zorunludur.",t:"required"},
-{s:0,l:"Haz\u0131rl\u0131k kursu / Studienkolleg kontrol et",d:"Diploman do\u011frudan tan\u0131nm\u0131yorsa Studienkolleg gerekebilir.",t:"recommended"},
-{s:1,l:"Kabul mektubunu al ve incele",d:"Ko\u015fullar\u0131, son tarihleri ve sonraki ad\u0131mlar\u0131 dikkatlice oku.",t:"required"},
-{s:1,l:"Belgeleri onaylat ve terc\u00fcme ettir",d:"Diploma, do\u011fum belgesi vb. \u2013 yeminli Almanca terc\u00fcme.",t:"required"},
-{s:1,l:"D\u00f6nem katk\u0131 pay\u0131n\u0131 \u00f6de",d:"D\u00f6nem \u00fccretini zaman\u0131nda \u00fcniversiteye g\u00f6nder.",t:"required"},
-{s:1,l:"Kay\u0131t belgelerini haz\u0131rla",d:"Vezikal\u0131k foto\u011fraf, doldurulmu\u015f formlar, sa\u011fl\u0131k sigortas\u0131 belgesi vb.",t:"required"},
-{s:2,l:"Bloke hesap a\u00e7 (y\u0131ll\u0131k ~11.904 \u20ac)",d:"Vize i\u00e7in zorunlu. Sa\u011flay\u0131c\u0131lar: Expatrio, Fintiba, Deutsche Bank.",t:"required"},
-{s:2,l:"Vize ba\u015fvurusu yap (\u00d6\u011frenci vizesi \u00a7 16b)",d:"Alman b\u00fcy\u00fckel\u00e7ili\u011finde randevu al. Belgeler: Kabul, bloke hesap, sigorta, pasaport.",t:"required"},
-{s:2,l:"Finansman belgelerini haz\u0131rla",d:"Bloke hesap, burs veya taahh\u00fctname.",t:"required"},
-{s:2,l:"Burs olanaklar\u0131n\u0131 ara\u015ft\u0131r (DAAD vb.)",d:"DAAD, Erasmus+, vak\u0131flar \u2013 ba\u015fvuru tarihlerine dikkat et.",t:"recommended"},
-{s:3,l:"Sa\u011fl\u0131k sigortas\u0131 yapt\u0131r",d:"Yasal (TK, AOK, Barmer) veya \u00f6zel \u2013 kay\u0131t ve vize i\u00e7in zorunlu.",t:"required"},
-{s:3,l:"\u0130lk haftalar i\u00e7in seyahat sa\u011fl\u0131k sigortas\u0131",d:"Alman sigortas\u0131 ba\u015flayana kadar olan s\u00fcreyi kapsar.",t:"recommended"},
-{s:3,l:"Konaklama bul (yurt / WG / daire)",d:"\u00d6\u011frenci yurdu, WG-Gesucht.de veya \u00f6zel ilanlar. Erken ba\u015fvur!",t:"required"},
-{s:3,l:"Sorumluluk sigortas\u0131 yapt\u0131r",d:"Tazminat taleplerine kar\u015f\u0131 koruma \u2013 Almanya\u2019da \u00e7ok tavsiye edilir.",t:"recommended"},
-{s:4,l:"U\u00e7ak bileti al",d:"Erken rezervasyon yap ve ta\u015f\u0131nma i\u00e7in bagaj planla.",t:"required"},
-{s:4,l:"\u00d6nemli belgeleri kopyala ve dijital yedekle",d:"Pasaport, kabul, sigorta, kira s\u00f6zle\u015fmesi \u2013 kopya ve bulutta.",t:"required"},
-{s:4,l:"Temel Almanca \u00f6\u011fren (A1\u2013A2)",d:"\u0130ngilizce programlarda bile g\u00fcnl\u00fck Almanca \u00e7ok i\u015fe yarar.",t:"recommended"},
-{s:4,l:"Almanya i\u00e7in SIM kart / internet ayarla",d:"\u00d6nceden prepaid SIM sipari\u015f et veya havalimaninda sat\u0131n al.",t:"optional"},
-{s:4,l:"Bavul listesi haz\u0131rla ve topla",d:"\u0130la\u00e7lar, adapt\u00f6r (Tip C/F), s\u0131cak giysiler, belge dosyas\u0131.",t:"recommended"}
-]
-},
-en:{
-hero_title:"Pre-Arrival Checklist",
-hero_sub:"Everything you need to complete before arriving in Germany \u2013 step by step.",
-progress_label:"tasks completed",
-cta_title:"Need support?",
-cta_text:"StudiStep guides you through every step \u2013 from application to arrival.",
-cta_btn:"Get free consultation",
-s1_title:"Program Selection \u0026 Application",
-s2_title:"Admission \u0026 Documents",
-s3_title:"Visa \u0026 Finances",
-s4_title:"Insurance \u0026 Housing",
-s5_title:"Travel \u0026 Preparation",
-required:"Required",recommended:"Recommended",optional:"Optional",
-items:[
-{s:0,l:"Research \u0026 choose a study program",d:"Compare programs, cities and universities. Check language requirements, quotas and semester dates.",t:"required"},
-{s:0,l:"Pass language test (DSH / TestDaF / IELTS)",d:"Depending on the program, you need a German or English language certificate.",t:"required"},
-{s:0,l:"Submit application via uni-assist or directly",d:"Check whether your university uses uni-assist or accepts direct applications. Watch the deadlines!",t:"required"},
-{s:0,l:"Apply for APS certificate (if required)",d:"Applicants from certain countries (e.g. China, Vietnam) must obtain an APS certificate.",t:"required"},
-{s:0,l:"Check preparatory course / Studienkolleg",d:"If your degree isn\u2019t directly recognized, you may need a Studienkolleg.",t:"recommended"},
-{s:1,l:"Receive \u0026 review admission letter",d:"Read carefully \u2013 check conditions, deadlines and next steps.",t:"required"},
-{s:1,l:"Get documents certified \u0026 translated",d:"Diplomas, birth certificate etc. \u2013 sworn translation into German.",t:"required"},
-{s:1,l:"Pay semester contribution",d:"Transfer the semester fee to the university on time.",t:"required"},
-{s:1,l:"Prepare enrollment documents",d:"Passport photo, filled forms, health insurance proof etc.",t:"required"},
-{s:2,l:"Open blocked account (approx. \u20ac11,904/year)",d:"Required for the visa. Providers: Expatrio, Fintiba, Deutsche Bank.",t:"required"},
-{s:2,l:"Apply for student visa (\u00a7 16b)",d:"Book appointment at German embassy. Documents: admission, blocked account, insurance, passport.",t:"required"},
-{s:2,l:"Compile proof of financing",d:"Blocked account, scholarship or formal obligation letter.",t:"required"},
-{s:2,l:"Check scholarship options (DAAD etc.)",d:"DAAD, Erasmus+, foundations \u2013 watch application deadlines.",t:"recommended"},
-{s:3,l:"Get health insurance",d:"Public (TK, AOK, Barmer) or private \u2013 required for enrollment \u0026 visa.",t:"required"},
-{s:3,l:"Travel health insurance for first weeks",d:"Covers the period until German health insurance kicks in.",t:"recommended"},
-{s:3,l:"Find housing (dorm / shared flat / apartment)",d:"Student services dorm, WG-Gesucht.de or private listings. Apply early!",t:"required"},
-{s:3,l:"Get liability insurance",d:"Protects against damage claims \u2013 highly recommended in Germany.",t:"recommended"},
-{s:4,l:"Book flight",d:"Book early and plan luggage for the move.",t:"required"},
-{s:4,l:"Copy \u0026 digitally back up important documents",d:"Passport, admission, insurance, lease \u2013 copies and cloud backup.",t:"required"},
-{s:4,l:"Learn basic German (A1\u2013A2)",d:"Even for English-taught programs: everyday German helps enormously.",t:"recommended"},
-{s:4,l:"Arrange SIM card / internet for Germany",d:"Order a prepaid SIM in advance or buy one at the airport.",t:"optional"},
-{s:4,l:"Create packing list \u0026 pack",d:"Essential meds, adapter (Type C/F), warm clothes, document folder.",t:"recommended"}
-]
-}
-};
+var T={de:{hero_title:"Pre-Arrival Checkliste",hero_sub:"Alles, was du vor deiner Ankunft in Deutschland erledigen musst \u2013 Schritt f\u00fcr Schritt.",progress_label:"Aufgaben erledigt",cta_title:"Unsicher, wo du anfangen sollst?",cta_text:"Wir begleiten dich pers\u00f6nlich durch jeden dieser Schritte \u2013 damit du nichts vergisst und alles rechtzeitig erledigt ist.",cta_btn:"Kostenlose Beratung anfragen",s1_title:"Studienwahl \u0026 Bewerbung",s2_title:"Zulassung \u0026 Dokumente",s3_title:"Visum \u0026 Finanzen",s4_title:"Versicherung \u0026 Unterkunft",s5_title:"Reise \u0026 Vorbereitung",required:"Pflicht",recommended:"Empfohlen",optional:"Optional",items:[{s:0,l:"Studiengang recherchieren \u0026 ausw\u00e4hlen",d:"Es gibt hunderte Programme \u2013 die richtige Wahl h\u00e4ngt von vielen Faktoren ab. Wir helfen dir, den passenden zu finden.",t:"required"},{s:0,l:"Sprachnachweis ablegen",d:"Je nach Studiengang wird ein bestimmtes Sprachzertifikat verlangt. Welches du brauchst, kl\u00e4ren wir gemeinsam.",t:"required"},{s:0,l:"Bewerbung einreichen",d:"Der Bewerbungsprozess unterscheidet sich je nach Universit\u00e4t. Fristen und Anforderungen variieren stark.",t:"required"},{s:0,l:"APS-Zertifikat beantragen (falls erforderlich)",d:"F\u00fcr Bewerber aus bestimmten L\u00e4ndern ist ein zus\u00e4tzliches Zertifikat erforderlich.",t:"required"},{s:0,l:"Studienkolleg pr\u00fcfen",d:"Nicht jeder Schulabschluss wird direkt anerkannt \u2013 in manchen F\u00e4llen ist ein Vorbereitungskurs n\u00f6tig.",t:"recommended"},{s:1,l:"Zulassungsbescheid pr\u00fcfen",d:"Der Bescheid enth\u00e4lt wichtige Bedingungen und Fristen, die du genau kennen musst.",t:"required"},{s:1,l:"Dokumente beglaubigen \u0026 \u00fcbersetzen lassen",d:"Bestimmte Unterlagen m\u00fcssen offiziell \u00fcbersetzt und beglaubigt werden. Wir sagen dir, welche.",t:"required"},{s:1,l:"Semesterbeitrag \u00fcberweisen",d:"Vor der Einschreibung muss ein Beitrag an die Universit\u00e4t gezahlt werden \u2013 fristgerecht.",t:"required"},{s:1,l:"Einschreibungsunterlagen vorbereiten",d:"F\u00fcr die Immatrikulation brauchst du verschiedene Nachweise. Die genaue Liste h\u00e4ngt von der Uni ab.",t:"required"},{s:2,l:"Sperrkonto er\u00f6ffnen",d:"Ein Sperrkonto ist Pflicht f\u00fcr das Visum. Es gibt verschiedene Anbieter \u2013 wir beraten dich zum besten Weg.",t:"required"},{s:2,l:"Visum beantragen",d:"Das Studienvisum erfordert mehrere Unterlagen und einen Termin bei der Botschaft. Die Vorbereitung ist entscheidend.",t:"required"},{s:2,l:"Finanzierungsnachweis zusammenstellen",d:"Du musst nachweisen, dass dein Studium finanziell abgesichert ist. Es gibt verschiedene M\u00f6glichkeiten.",t:"required"},{s:2,l:"Stipendienm\u00f6glichkeiten pr\u00fcfen",d:"Es gibt zahlreiche F\u00f6rderprogramme \u2013 viele wissen nicht, dass sie f\u00f6rderf\u00e4hig sind.",t:"recommended"},{s:3,l:"Krankenversicherung abschlie\u00dfen",d:"Ohne Krankenversicherung keine Einschreibung und kein Visum. Die Wahl des richtigen Tarifs ist wichtig.",t:"required"},{s:3,l:"Reisekrankenversicherung f\u00fcr die Anfangszeit",d:"F\u00fcr die ersten Wochen in Deutschland brauchst du eine \u00dcberbr\u00fcckungsversicherung.",t:"recommended"},{s:3,l:"Unterkunft organisieren",d:"Wohnheim, WG oder eigene Wohnung \u2013 der Wohnungsmarkt in Deutschland ist anspruchsvoll. Fr\u00fch anfangen lohnt sich.",t:"required"},{s:3,l:"Haftpflichtversicherung abschlie\u00dfen",d:"In Deutschland fast unverzichtbar \u2013 sch\u00fctzt dich vor unerwarteten Kosten.",t:"recommended"},{s:4,l:"Flug buchen",d:"Rechtzeitig buchen spart Geld. Achte auf Gep\u00e4ckregelungen f\u00fcr den Umzug.",t:"required"},{s:4,l:"Wichtige Dokumente sichern",d:"Alle relevanten Unterlagen sollten kopiert und digital gesichert werden \u2013 f\u00fcr den Notfall.",t:"required"},{s:4,l:"Grundlegendes Deutsch lernen",d:"Selbst bei englischsprachigen Programmen: Alltagsdeutsch erleichtert den Start enorm.",t:"recommended"},{s:4,l:"SIM-Karte / Internet vorbereiten",d:"Damit du ab Tag 1 erreichbar bist, lohnt es sich, das vorher zu kl\u00e4ren.",t:"optional"},{s:4,l:"Packliste erstellen \u0026 packen",d:"Was du unbedingt mitnehmen solltest und was du vor Ort besorgen kannst \u2013 wir geben dir Tipps.",t:"recommended"}]},tr:{hero_title:"Var\u0131\u015f \u00d6ncesi Kontrol Listesi",hero_sub:"Almanya\u2019ya gelmeden \u00f6nce tamamlaman gereken her \u015fey \u2013 ad\u0131m ad\u0131m.",progress_label:"g\u00f6rev tamamland\u0131",cta_title:"Nereden ba\u015flayaca\u011f\u0131ndan emin de\u011fil misin?",cta_text:"Her ad\u0131mda sana ki\u015fisel olarak e\u015flik ediyoruz \u2013 hi\u00e7bir \u015fey unutma ve her \u015feyi zaman\u0131nda tamamla.",cta_btn:"\u00dccretsiz dan\u0131\u015fmanl\u0131k talep et",s1_title:"B\u00f6l\u00fcm Se\u00e7imi \u0026 Ba\u015fvuru",s2_title:"Kabul \u0026 Belgeler",s3_title:"Vize \u0026 Finans",s4_title:"Sigorta \u0026 Konaklama",s5_title:"Seyahat \u0026 Haz\u0131rl\u0131k",required:"Zorunlu",recommended:"Tavsiye",optional:"Opsiyonel",items:[{s:0,l:"B\u00f6l\u00fcm ara\u015ft\u0131r ve se\u00e7",d:"Y\u00fczlerce program var \u2013 do\u011fru se\u00e7im birden fazla fakt\u00f6re ba\u011fl\u0131. Sana uygun olan\u0131 birlikte bulal\u0131m.",t:"required"},{s:0,l:"Dil s\u0131nav\u0131n\u0131 ge\u00e7",d:"B\u00f6l\u00fcme g\u00f6re belirli bir dil sertifikas\u0131 gereklidir. Hangisine ihtiyac\u0131n oldu\u011funu birlikte belirleyelim.",t:"required"},{s:0,l:"Ba\u015fvuruyu g\u00f6nder",d:"Ba\u015fvuru s\u00fcreci \u00fcniversiteye g\u00f6re de\u011fi\u015fir. Son tarihler ve gereksinimler b\u00fcy\u00fck farkl\u0131l\u0131klar g\u00f6sterir.",t:"required"},{s:0,l:"APS sertifikas\u0131 ba\u015fvurusu (gerekiyorsa)",d:"Baz\u0131 \u00fclkelerden ba\u015fvuranlar i\u00e7in ek bir sertifika gereklidir.",t:"required"},{s:0,l:"Studienkolleg kontrol et",d:"Her diploma do\u011frudan tan\u0131nmaz \u2013 baz\u0131 durumlarda haz\u0131rl\u0131k kursu gerekebilir.",t:"recommended"},{s:1,l:"Kabul mektubunu incele",d:"Kabul mektubu \u00f6nemli ko\u015fullar ve tarihler i\u00e7erir. Bunlar\u0131 tam olarak bilmen gerekir.",t:"required"},{s:1,l:"Belgeleri onaylat ve terc\u00fcme ettir",d:"Baz\u0131 belgeler resmi olarak terc\u00fcme edilmeli ve onaylanmal\u0131d\u0131r. Hangilerini sana s\u00f6yleriz.",t:"required"},{s:1,l:"D\u00f6nem katk\u0131 pay\u0131n\u0131 \u00f6de",d:"Kay\u0131ttan \u00f6nce \u00fcniversiteye bir \u00f6deme yap\u0131lmal\u0131d\u0131r \u2013 zaman\u0131nda.",t:"required"},{s:1,l:"Kay\u0131t belgelerini haz\u0131rla",d:"Kay\u0131t i\u00e7in \u00e7e\u015fitli belgelere ihtiyac\u0131n var. Kesin liste \u00fcniversiteye g\u00f6re de\u011fi\u015fir.",t:"required"},{s:2,l:"Bloke hesap a\u00e7",d:"Bloke hesap vize i\u00e7in zorunludur. Farkl\u0131 sa\u011flay\u0131c\u0131lar var \u2013 en iyi yol i\u00e7in sana dan\u0131\u015fmanl\u0131k yap\u0131yoruz.",t:"required"},{s:2,l:"Vize ba\u015fvurusu yap",d:"\u00d6\u011frenci vizesi birden fazla belge ve b\u00fcy\u00fckel\u00e7ilik randevusu gerektirir. Haz\u0131rl\u0131k \u00e7ok \u00f6nemli.",t:"required"},{s:2,l:"Finansman belgelerini haz\u0131rla",d:"E\u011fitiminin finansal olarak g\u00fcvence alt\u0131nda oldu\u011funu kan\u0131tlaman gerekir. Farkl\u0131 se\u00e7enekler var.",t:"required"},{s:2,l:"Burs olanaklar\u0131n\u0131 ara\u015ft\u0131r",d:"\u00c7ok say\u0131da destek program\u0131 var \u2013 bir\u00e7ok ki\u015fi hak sahibi oldu\u011funu bilmiyor.",t:"recommended"},{s:3,l:"Sa\u011fl\u0131k sigortas\u0131 yapt\u0131r",d:"Sa\u011fl\u0131k sigortas\u0131 olmadan ne kay\u0131t ne de vize m\u00fcmk\u00fcn. Do\u011fru tarife se\u00e7imi \u00f6nemli.",t:"required"},{s:3,l:"Ba\u015flang\u0131\u00e7 d\u00f6nemi i\u00e7in seyahat sigortas\u0131",d:"Almanya\u2019daki ilk haftalar i\u00e7in ge\u00e7ici bir sigortaya ihtiyac\u0131n var.",t:"recommended"},{s:3,l:"Konaklama organize et",d:"Yurt, WG veya kendi daire \u2013 Almanya\u2019da konut piyasas\u0131 zorlu. Erken ba\u015flamak \u00f6nemli.",t:"required"},{s:3,l:"Sorumluluk sigortas\u0131 yapt\u0131r",d:"Almanya\u2019da neredeyse vazge\u00e7ilmez \u2013 beklenmedik masraflara kar\u015f\u0131 korur.",t:"recommended"},{s:4,l:"U\u00e7ak bileti al",d:"Erken rezervasyon tasarruf sa\u011flar. Ta\u015f\u0131nma i\u00e7in bagaj kurallar\u0131na dikkat et.",t:"required"},{s:4,l:"\u00d6nemli belgeleri yedekle",d:"T\u00fcm \u00f6nemli belgeler kopyalanmal\u0131 ve dijital olarak saklanmal\u0131d\u0131r.",t:"required"},{s:4,l:"Temel Almanca \u00f6\u011fren",d:"\u0130ngilizce programlarda bile g\u00fcnl\u00fck Almanca ba\u015flang\u0131c\u0131 \u00e7ok kolayla\u015ft\u0131r\u0131r.",t:"recommended"},{s:4,l:"SIM kart / internet haz\u0131rla",d:"1. g\u00fcnden itibaren ula\u015f\u0131labilir olmak i\u00e7in bunu \u00f6nceden halletmek mant\u0131kl\u0131.",t:"optional"},{s:4,l:"Bavul listesi haz\u0131rla ve topla",d:"Neyi mutlaka getirmen gerekti\u011fini ve neyi yerinde bulabilece\u011fini sana s\u00f6yleriz.",t:"recommended"}]},en:{hero_title:"Pre-Arrival Checklist",hero_sub:"Everything you need to complete before arriving in Germany \u2013 step by step.",progress_label:"tasks completed",cta_title:"Not sure where to start?",cta_text:"We personally guide you through every single step \u2013 so nothing gets missed and everything is done on time.",cta_btn:"Request free consultation",s1_title:"Program Selection \u0026 Application",s2_title:"Admission \u0026 Documents",s3_title:"Visa \u0026 Finances",s4_title:"Insurance \u0026 Housing",s5_title:"Travel \u0026 Preparation",required:"Required",recommended:"Recommended",optional:"Optional",items:[{s:0,l:"Research \u0026 choose a study program",d:"There are hundreds of programs \u2013 the right choice depends on many factors. We help you find the best fit.",t:"required"},{s:0,l:"Pass the required language test",d:"A specific language certificate is required depending on the program. We will clarify which one you need.",t:"required"},{s:0,l:"Submit your application",d:"The application process varies by university. Deadlines and requirements differ significantly.",t:"required"},{s:0,l:"Apply for APS certificate (if required)",d:"Applicants from certain countries need an additional certificate.",t:"required"},{s:0,l:"Check Studienkolleg requirements",d:"Not every school diploma is directly recognized \u2013 a preparatory course may be needed.",t:"recommended"},{s:1,l:"Review your admission letter",d:"The letter contains important conditions and deadlines you need to know precisely.",t:"required"},{s:1,l:"Get documents certified \u0026 translated",d:"Certain documents must be officially translated and certified. We will tell you which ones.",t:"required"},{s:1,l:"Pay semester contribution",d:"A fee must be paid to the university before enrollment \u2013 on time.",t:"required"},{s:1,l:"Prepare enrollment documents",d:"You will need various documents for enrollment. The exact list depends on the university.",t:"required"},{s:2,l:"Open a blocked account",d:"A blocked account is mandatory for the visa. There are different providers \u2013 we will advise you on the best option.",t:"required"},{s:2,l:"Apply for your student visa",d:"The student visa requires several documents and an embassy appointment. Preparation is key.",t:"required"},{s:2,l:"Compile proof of financing",d:"You must prove your studies are financially secured. There are several options available.",t:"required"},{s:2,l:"Explore scholarship opportunities",d:"There are numerous funding programs \u2013 many do not realize they are eligible.",t:"recommended"},{s:3,l:"Get health insurance",d:"No health insurance means no enrollment and no visa. Choosing the right plan matters.",t:"required"},{s:3,l:"Travel insurance for the initial period",d:"You will need temporary coverage for your first weeks in Germany.",t:"recommended"},{s:3,l:"Arrange housing",d:"Dorm, shared flat or your own apartment \u2013 the housing market in Germany is competitive. Start early.",t:"required"},{s:3,l:"Get liability insurance",d:"Almost essential in Germany \u2013 protects you from unexpected costs.",t:"recommended"},{s:4,l:"Book your flight",d:"Booking early saves money. Pay attention to luggage rules for the move.",t:"required"},{s:4,l:"Back up important documents",d:"All relevant documents should be copied and stored digitally \u2013 just in case.",t:"required"},{s:4,l:"Learn basic German",d:"Even with English-taught programs, basic German makes the start much easier.",t:"recommended"},{s:4,l:"Prepare SIM card / internet",d:"To be reachable from day one, it is worth sorting this out beforehand.",t:"optional"},{s:4,l:"Create a packing list \u0026 pack",d:"What you absolutely need to bring and what you can get on-site \u2013 we will give you tips.",t:"recommended"}]}};
 
-var currentLang = 'de';
-try { var stored = localStorage.getItem('studistep_lang'); if(stored) currentLang = stored; } catch(e){}
-var checked = {};
-try { var sc = localStorage.getItem('studistep_checked'); if(sc) checked = JSON.parse(sc); } catch(e){}
+var currentLang='de';
+try{var stored=localStorage.getItem('studistep_lang');if(stored)currentLang=stored;}catch(e){}
+var checked={};
+try{var sc=localStorage.getItem('studistep_checked');if(sc)checked=JSON.parse(sc);}catch(e){}
 
-var sectionIcons = [
-{icon:'\uD83C\uDF93', cls:'red'},
-{icon:'\uD83D\uDCC4', cls:'gold'},
-{icon:'\uD83C\uDFE6', cls:'green'},
-{icon:'\uD83C\uDFE0', cls:'blue'},
-{icon:'\u2708\uFE0F', cls:'purple'}
-];
-var sectionKeys = ['s1_title','s2_title','s3_title','s4_title','s5_title'];
+var sectionIcons=[{icon:'\uD83C\uDF93',cls:'red'},{icon:'\uD83D\uDCC4',cls:'gold'},{icon:'\uD83C\uDFE6',cls:'green'},{icon:'\uD83C\uDFE0',cls:'blue'},{icon:'\u2708\uFE0F',cls:'purple'}];
+var sectionKeys=['s1_title','s2_title','s3_title','s4_title','s5_title'];
 
-function switchLang(lang){
-currentLang = lang;
-try { localStorage.setItem('studistep_lang', lang); } catch(e){}
-var btns = document.querySelectorAll('.lang-btn');
-for(var i=0;i<btns.length;i++){
-var txt = btns[i].textContent.trim().toLowerCase();
-btns[i].classList.toggle('active',
-(lang==='de' && txt.indexOf('deutsch')>=0) ||
-(lang==='tr' && txt.indexOf('t')===0) ||
-(lang==='en' && txt.indexOf('english')>=0)
-);
-}
-render();
-}
+function switchLang(lang){currentLang=lang;try{localStorage.setItem('studistep_lang',lang);}catch(e){}var btns=document.querySelectorAll('.lang-btn');for(var i=0;i<btns.length;i++){var txt=btns[i].textContent.trim().toLowerCase();btns[i].classList.toggle('active',(lang==='de'&&txt.indexOf('deutsch')>=0)||(lang==='tr'&&txt.indexOf('t')===0)||(lang==='en'&&txt.indexOf('english')>=0));}render();}
 
-function toggleItem(idx){
-if(checked[idx]) delete checked[idx]; else checked[idx] = true;
-try { localStorage.setItem('studistep_checked', JSON.stringify(checked)); } catch(e){}
-updateProgress();
-var el = document.querySelector('[data-idx="'+idx+'"]');
-if(el) el.classList.toggle('done', !!checked[idx]);
-}
+function toggleItem(idx){if(checked[idx])delete checked[idx];else checked[idx]=true;try{localStorage.setItem('studistep_checked',JSON.stringify(checked));}catch(e){}updateProgress();var el=document.querySelector('[data-idx="'+idx+'"]');if(el)el.classList.toggle('done',!!checked[idx]);}
 
-function toggleSection(secIdx){
-var secs = document.querySelectorAll('.section');
-if(secs[secIdx]) secs[secIdx].classList.toggle('collapsed');
-}
+function toggleSection(secIdx){var secs=document.querySelectorAll('.section');if(secs[secIdx])secs[secIdx].classList.toggle('collapsed');}
 
-function updateProgress(){
-var t = T[currentLang];
-var total = t.items.length;
-var done = 0;
-for(var i=0;i<t.items.length;i++){ if(checked[i]) done++; }
-var pct = total ? Math.round(done/total*100) : 0;
-var circ = 2 * Math.PI * 23;
-document.getElementById('progCircle').setAttribute('stroke-dashoffset', String(circ - (circ * pct / 100)));
-document.getElementById('progPct').textContent = pct + '%';
-document.getElementById('progDone').textContent = String(done);
-document.getElementById('progTotal').textContent = String(total);
+function updateProgress(){var t=T[currentLang];var total=t.items.length;var done=0;for(var i=0;i<t.items.length;i++){if(checked[i])done++;}var pct=total?Math.round(done/total*100):0;var circ=2*Math.PI*23;document.getElementById('progCircle').setAttribute('stroke-dashoffset',String(circ-(circ*pct/100)));document.getElementById('progPct').textContent=pct+'%';document.getElementById('progDone').textContent=String(done);document.getElementById('progTotal').textContent=String(total);var counts=document.querySelectorAll('.section-count');for(var si=0;si<counts.length;si++){var items=[];for(var j=0;j<t.items.length;j++){if(t.items[j].s===si)items.push(j);}var sDone=0;for(var k=0;k<items.length;k++){if(checked[items[k]])sDone++;}counts[si].textContent=sDone+'/'+items.length;}}
 
-var counts = document.querySelectorAll('.section-count');
-for(var si=0;si<counts.length;si++){
-var items = [];
-for(var j=0;j<t.items.length;j++){ if(t.items[j].s===si) items.push(j); }
-var sDone = 0;
-for(var k=0;k<items.length;k++){ if(checked[items[k]]) sDone++; }
-counts[si].textContent = sDone + '/' + items.length;
-}
-}
+function render(){var t=T[currentLang];var i18nEls=document.querySelectorAll('[data-i18n]');for(var i=0;i<i18nEls.length;i++){var key=i18nEls[i].getAttribute('data-i18n');if(t[key])i18nEls[i].textContent=t[key];}var container=document.getElementById('checklistContent');var html='';for(var si=0;si<5;si++){var items=[];for(var j=0;j<t.items.length;j++){if(t.items[j].s===si)items.push({item:t.items[j],idx:j});}var ic=sectionIcons[si];html+='<div class="section">';html+='<div class="section-header" onclick="toggleSection('+si+')">';html+='<div class="section-icon '+ic.cls+'">'+ic.icon+'</div>';html+='<div class="section-title">'+t[sectionKeys[si]]+'</div>';html+='<div class="section-count">0/'+items.length+'</div>';html+='<div class="section-toggle">\u25BC</div>';html+='</div>';html+='<div class="check-list">';for(var k=0;k<items.length;k++){var item=items[k].item;var globalIdx=items[k].idx;var isDone=!!checked[globalIdx];var tagClass=item.t==='required'?'tag-required':item.t==='recommended'?'tag-recommended':'tag-optional';html+='<div class="check-item'+(isDone?' done':'')+'" data-idx="'+globalIdx+'" onclick="toggleItem('+globalIdx+')">';html+='<div class="check-box"></div>';html+='<div class="check-info">';html+='<div class="check-label">'+item.l+'</div>';html+='<div class="check-desc">'+item.d+'</div>';html+='<span class="check-tag '+tagClass+'">'+t[item.t]+'</span>';html+='</div>';html+='</div>';}html+='</div></div>';}html+='<div class="cta-box">';html+='<h3>'+t.cta_title+'</h3>';html+='<p>'+t.cta_text+'</p>';html+='<a class="cta-btn" href="https://studistep.de" target="_blank">'+t.cta_btn+'</a>';html+='<br><br>';html+='<a class="phone-link" href="tel:+492219626727">+49 (0) 221 96267727</a>';html+='</div>';container.innerHTML=html;updateProgress();}
 
-function render(){
-var t = T[currentLang];
-var i18nEls = document.querySelectorAll('[data-i18n]');
-for(var i=0;i<i18nEls.length;i++){
-var key = i18nEls[i].getAttribute('data-i18n');
-if(t[key]) i18nEls[i].textContent = t[key];
-}
-
-var container = document.getElementById('checklistContent');
-var html = '';
-
-for(var si = 0; si < 5; si++){
-var items = [];
-for(var j=0;j<t.items.length;j++){ if(t.items[j].s===si) items.push({item:t.items[j],idx:j}); }
-var ic = sectionIcons[si];
-html += '<div class="section">';
-html += '<div class="section-header" onclick="toggleSection('+si+')">';
-html += '<div class="section-icon '+ic.cls+'">'+ic.icon+'</div>';
-html += '<div class="section-title">'+t[sectionKeys[si]]+'</div>';
-html += '<div class="section-count">0/'+items.length+'</div>';
-html += '<div class="section-toggle">\u25BC</div>';
-html += '</div>';
-html += '<div class="check-list">';
-
-for(var k=0;k<items.length;k++){
-var item = items[k].item;
-var globalIdx = items[k].idx;
-var isDone = !!checked[globalIdx];
-var tagClass = item.t === 'required' ? 'tag-required' : item.t === 'recommended' ? 'tag-recommended' : 'tag-optional';
-html += '<div class="check-item'+(isDone ? ' done' : '')+'" data-idx="'+globalIdx+'" onclick="toggleItem('+globalIdx+')">';
-html += '<div class="check-box"></div>';
-html += '<div class="check-info">';
-html += '<div class="check-label">'+item.l+'</div>';
-html += '<div class="check-desc">'+item.d+'</div>';
-html += '<span class="check-tag '+tagClass+'">'+t[item.t]+'</span>';
-html += '</div>';
-html += '</div>';
-}
-
-html += '</div></div>';
-}
-
-html += '<div class="cta-box">';
-html += '<h3>'+t.cta_title+'</h3>';
-html += '<p>'+t.cta_text+'</p>';
-html += '<a class="cta-btn" href="https://studistep.de" target="_blank">'+t.cta_btn+'</a>';
-html += '<br><br>';
-html += '<a class="phone-link" href="tel:+492219626727">+49 (0) 221 96267727</a>';
-html += '</div>';
-
-container.innerHTML = html;
-updateProgress();
-}
-
-render();
-switchLang(currentLang);
+render();switchLang(currentLang);
 </script>
 </body>
 </html>
